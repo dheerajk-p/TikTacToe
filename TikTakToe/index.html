@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tic Tac Toe</title>
+</head>
+<style> 
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #a0a4ad 0%, #688bb8 50%, #388ca3 100%);
+}
+
+.row {
+  display: flex;
+  
+}
+  .col {
+    height: 150px;
+    width: 150px;
+    border: 5px solid black;
+    font-size: 125px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+  
+
+  }
+  .x-color {
+  color: #2563eb;
+}
+
+.o-color {
+  color: #16a34a;
+}
+
+  #result {
+  display: none;
+  font-size: 36px;
+  font-weight: bold;
+  margin-top: 20px;
+}
+#reset {
+  margin-top: 16px;
+  padding: 16px 60px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  background-color: #e11d48;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  letter-spacing: 1px;
+}
+</style>
+<body>
+  <h1>Tic Tac Toe Game</h1>
+  <div class="container">
+    <div class="grid">
+      <div class="row">
+        <div onclick="handleClick(this)"  id="0" class="col"></div>
+        <div onclick="handleClick(this)"  id="1" class="col"></div>
+        <div onclick="handleClick(this)"  id="2" class="col"></div>
+      </div>
+      <div class="row">
+        <div onclick="handleClick(this)"  id="3"  class="col"></div>
+        <div onclick="handleClick(this)"  id="4" class="col"></div>
+        <div onclick="handleClick(this)"  id="5" class="col"></div>
+      </div>
+      <div class="row">
+        <div onclick="handleClick(this)"  id="6" class="col"></div>
+        <div onclick="handleClick(this)"  id="7" class="col"></div>
+        <div onclick="handleClick(this)"  id="8" class="col"></div>
+      </div>
+    </div>
+  </div>
+  <div id="result"></div>
+  <button id="reset" onclick="resetGame()">Reset</button>
+ <script src="script.js"></script> 
+</body>
+</html>
